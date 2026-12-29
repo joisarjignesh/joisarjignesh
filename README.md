@@ -48,4 +48,4 @@ I've also started working with Laravel Rust, Laravel's new framework, now in bet
 
 **Have a role or a project?** [Send me a message](https://jigneshjoisar.web.app/contact).
 
-More from me: [Stack Overflow](https://stackoverflow.com/users/4101154/jignesh-joisar) · [Packagist](https://packagist.org/packages/joisarjignesh/bigbluebutton) · [Medium](https://medium.com/@joisarjignesh) · [X](https://twitter.com/joisarjignesh)
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/joisarjignesh) · [Stack Overflow](https://stackoverflow.com/users/4101154/jignesh-joisar) · [Packagist](https://packagist.org/packages/joisarjignesh/bigbluebutton) · [Medium](https://medium.com/@joisarjignesh) · [X](https://twitter.com/joisarjignesh) · [Telegram](https://t.me/joisarjignesh) · [Instagram](https://www.instagram.com/jigneshjoisar)
